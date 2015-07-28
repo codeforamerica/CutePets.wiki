@@ -1,4 +1,5 @@
-Welcome to the CutePets wiki!
+Welcome to the CutePets wiki!  
+**If you read this and have already redeployed a Twitter bot, please share your insights below!**
 
 # Tips for increasing followers
 _What was your strategy to increase followers of the Twitter bot?_  
